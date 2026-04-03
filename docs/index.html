@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enterprise AI Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Syne', system-ui, sans-serif;
+      background: linear-gradient(135deg, #009E8A 0%, #007A6E 50%, #005A52 100%);
+      color: white;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .container {
+      max-width: 800px;
+      text-align: center;
+      padding: 60px 40px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 24px;
+      backdrop-filter: blur(20px);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+    .icon {
+      font-size: 80px;
+      margin-bottom: 20px;
+      animation: float 3s ease-in-out infinite;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+    h1 {
+      font-size: 56px;
+      font-weight: 800;
+      margin-bottom: 16px;
+      letter-spacing: -1px;
+    }
+    .subtitle {
+      font-size: 22px;
+      font-weight: 600;
+      margin-bottom: 40px;
+      opacity: 0.95;
+    }
+    .status-card {
+      background: rgba(255,255,255,0.15);
+      padding: 24px 32px;
+      border-radius: 16px;
+      margin-bottom: 30px;
+      border: 1px solid rgba(255,255,255,0.25);
+    }
+    .status-title {
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+      opacity: 0.8;
+      font-weight: 600;
+    }
+    .status-value {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    .status-detail {
+      font-size: 14px;
+      opacity: 0.85;
+      line-height: 1.6;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin-top: 40px;
+    }
+    .feature {
+      background: rgba(255,255,255,0.08);
+      padding: 20px;
+      border-radius: 12px;
+      border: 1px solid rgba(255,255,255,0.15);
+    }
+    .feature-icon {
+      font-size: 32px;
+      margin-bottom: 8px;
+    }
+    .feature-title {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .feature-desc {
+      font-size: 13px;
+      opacity: 0.85;
+      line-height: 1.4;
+    }
+    .docs-link {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 14px 28px;
+      background: rgba(255,255,255,0.2);
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 15px;
+      border: 1px solid rgba(255,255,255,0.3);
+      transition: all 0.3s;
+    }
+    .docs-link:hover {
+      background: rgba(255,255,255,0.3);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+    .repo-link {
+      margin-top: 20px;
+      font-size: 14px;
+      opacity: 0.8;
+    }
+    .repo-link a {
+      color: white;
+      text-decoration: none;
+      border-bottom: 1px dashed rgba(255,255,255,0.5);
+    }
+    .repo-link a:hover {
+      border-bottom-style: solid;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="icon">🚀</div>
+    <h1>Enterprise AI</h1>
+    <p class="subtitle">Activation & Delivery Platform</p>
+
+    <div class="status-card">
+      <div class="status-title">Current Status</div>
+      <div class="status-value">⚙️ Build Pipeline Setup Required</div>
+      <div class="status-detail">
+        Repository structure complete. Dashboard awaiting npm dependencies installation and production build.
+        See <strong>DEPLOYMENT.md</strong> for setup instructions.
+      </div>
+    </div>
+
+    <div class="features">
+      <div class="feature">
+        <div class="feature-icon">◈</div>
+        <div class="feature-title">AI Ecosystem</div>
+        <div class="feature-desc">Organizational visualization & structure</div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">⬡</div>
+        <div class="feature-title">Agent Framework</div>
+        <div class="feature-desc">Class 1-4 agent classification</div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">▲</div>
+        <div class="feature-title">Metrics Dashboard</div>
+        <div class="feature-desc">Adoption analytics & reporting</div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">⬢</div>
+        <div class="feature-title">Skills Repository</div>
+        <div class="feature-desc">Prompts, tools & templates</div>
+      </div>
+    </div>
+
+    <a href="https://github.com/YOUR_USERNAME/EnterpriseAI" class="docs-link" target="_blank">
+      📚 View Documentation
+    </a>
+
+    <div class="repo-link">
+      <a href="https://github.com/YOUR_USERNAME/EnterpriseAI" target="_blank">GitHub Repository</a>
+    </div>
+  </div>
+</body>
+</html>
