@@ -10,12 +10,14 @@
 | Setting | Value |
 |---------|-------|
 | **Repository Name** | EnterpriseAI |
+| **GitHub URL** | https://github.com/gbaran-a11y/EnterpriseAI |
+| **Live Site** | https://gbaran-a11y.github.io/EnterpriseAI/ |
 | **Local Path** | `C:\Users\gbaran\EnterpriseAI` |
 | **Size** | 301 KB |
-| **Files** | 14 files (excluding .git) |
-| **Commits** | 5 commits |
-| **Branch** | master (will be renamed to main) |
-| **Remote** | Not yet configured (awaiting GitHub creation) |
+| **Files** | 15 files (excluding .git) |
+| **Commits** | 6 commits |
+| **Branch** | main |
+| **Status** | ✅ Pushed to GitHub |
 
 ---
 
@@ -180,10 +182,11 @@ The complete dashboard includes 8 main sections:
 - **Folder:** /docs
 - **Custom domain:** (optional)
 
-**Live URL will be:**
+**Live URL:**
 ```
-https://YOUR_USERNAME.github.io/EnterpriseAI/
+https://gbaran-a11y.github.io/EnterpriseAI/
 ```
+Enable at: https://github.com/gbaran-a11y/EnterpriseAI/settings/pages
 
 ---
 

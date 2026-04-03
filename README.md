@@ -95,6 +95,11 @@ The web dashboard provides:
 
 Internal use only - Proprietary
 
+## Live Site
+
+**Repository:** https://github.com/gbaran-a11y/EnterpriseAI  
+**GitHub Pages:** https://gbaran-a11y.github.io/EnterpriseAI/
+
 ## Contact
 
 For questions about AI governance, agent deployment, or this repository, contact the AI TAG team.

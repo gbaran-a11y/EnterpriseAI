@@ -21,28 +21,16 @@ Your local repository is **100% ready** with:
 4. ⚠️ **DO NOT** check any boxes (no README, no .gitignore, no license)
 5. Click **"Create repository"**
 
-### Step 2: Note Your Username
+### Step 2: ✅ COMPLETED
 
-After creating, you'll see a URL like:
+Your repository is live at:
 ```
-https://github.com/YOUR_USERNAME/EnterpriseAI
+https://github.com/gbaran-a11y/EnterpriseAI
 ```
-**Remember YOUR_USERNAME** - you'll need it in the next step.
 
-### Step 3: Push Your Code (30 seconds)
+### Step 3: ✅ COMPLETED
 
-Copy and paste these commands (replace YOUR_USERNAME):
-
-```bash
-cd C:/Users/gbaran/EnterpriseAI
-
-# Add GitHub as remote
-git remote add origin https://github.com/YOUR_USERNAME/EnterpriseAI.git
-
-# Push to GitHub
-git branch -M main
-git push -u origin main
-```
+Code successfully pushed to GitHub with 6 commits!
 
 #### If Asked for Credentials:
 
@@ -56,20 +44,18 @@ GitHub requires a Personal Access Token (not password):
 6. **COPY THE TOKEN** (green text - you won't see it again!)
 7. When git asks for password: **PASTE TOKEN**
 
-### Step 4: Enable GitHub Pages (1 minute)
+### Step 4: Enable GitHub Pages (1 minute) ← DO THIS NOW
 
-1. Go to your repository: `https://github.com/YOUR_USERNAME/EnterpriseAI`
-2. Click **Settings** tab
-3. Click **Pages** in left sidebar
-4. Under "Build and deployment":
+1. Go to: `https://github.com/gbaran-a11y/EnterpriseAI/settings/pages`
+2. Under "Build and deployment":
    - Source: **Deploy from a branch**
    - Branch: **main**
    - Folder: **/docs**
-5. Click **Save**
+3. Click **Save**
 
 After 1-2 minutes, your site will be live at:
 ```
-https://YOUR_USERNAME.github.io/EnterpriseAI/
+https://gbaran-a11y.github.io/EnterpriseAI/
 ```
 
 ## 🎉 Done!
